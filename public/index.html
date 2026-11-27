@@ -1,0 +1,548 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TripCare helps patients explore international healthcare options, compare estimated treatment costs, and plan medical travel.">
+
+    <title>TripCare | Healthcare Without Borders</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">✚ TripCare</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#treatments">Treatments</a></li>
+                <li><a href="#comparison">Compare Prices</a></li>
+                <li><a href="#providers">Providers</a></li>
+                <li><a href="#countries">Destinations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#consultation" class="nav-button">Get Started</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+
+                <span class="eyebrow">HEALTHCARE WITHOUT BORDERS</span>
+
+                <h1>Better Healthcare.<br>
+                    Smarter Travel.</h1>
+
+                <p>
+                    Discover international healthcare options,
+                    compare estimated treatment costs, and explore
+                    medical travel opportunities around the world.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#treatments" class="primary-button">
+                        Explore Treatments
+                    </a>
+
+                    <a href="#how-it-works" class="secondary-button">
+                        How It Works
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    Explore healthcare options in the USA, Egypt, and Turkey.
+                </p>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+                    alt="Healthcare professional in a medical setting">
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro section-padding">
+            <span class="eyebrow">YOUR JOURNEY STARTS HERE</span>
+
+            <h2>Healthcare Options Made Easier</h2>
+
+            <p>
+                Finding affordable healthcare should not be difficult.
+                TripCare helps you explore healthcare providers in
+                different countries, compare estimated prices, and
+                organize your medical travel research in one place.
+            </p>
+        </section>
+
+        <!-- Treatments -->
+        <section class="treatments section-padding" id="treatments">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE YOUR OPTIONS</span>
+
+                <h2>Explore Medical Treatments</h2>
+
+                <p>
+                    Discover different healthcare services available
+                    through international providers.
+                </p>
+            </div>
+
+            <div class="treatment-grid">
+
+                <article class="treatment-card">
+                    <div class="treatment-icon">🦷</div>
+                    <h3>Dental Care</h3>
+                    <p>
+                        Explore dental procedures and compare
+                        estimated treatment costs.
+                    </p>
+                    <a href="#comparison">Compare Prices →</a>
+                </article>
+
+                <article class="treatment-card">
+                    <div class="treatment-icon">✂️</div>
+                    <h3>Hair Transplant</h3>
+                    <p>
+                        Discover international hair restoration
+                        service options.
+                    </p>
+                    <a href="#comparison">Compare Prices →</a>
+                </article>
+
+                <article class="treatment-card">
+                    <div class="treatment-icon">👁️</div>
+                    <h3>Eye Care</h3>
+                    <p>
+                        Explore available eye care procedures
+                        and provider information.
+                    </p>
+                    <a href="#comparison">Compare Prices →</a>
+                </article>
+
+                <article class="treatment-card">
+                    <div class="treatment-icon">🏥</div>
+                    <h3>Other Procedures</h3>
+                    <p>
+                        Discover additional medical services
+                        offered by international providers.
+                    </p>
+                    <a href="#consultation">Request Information →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Price Comparison -->
+        <section class="comparison section-padding" id="comparison">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE ESTIMATED COSTS</span>
+
+                <h2>Compare Treatment Prices</h2>
+
+                <p>
+                    Explore illustrative treatment cost estimates
+                    in three destinations.
+                </p>
+            </div>
+
+            <div class="comparison-controls">
+
+                <label for="treatment-select">
+                    Select a treatment
+                </label>
+
+                <select id="treatment-select">
+                    <option value="dental">Dental Care</option>
+                    <option value="hair">Hair Transplant</option>
+                    <option value="eye">Eye Care</option>
+                </select>
+
+            </div>
+
+            <div class="comparison-table-wrapper">
+
+                <table class="comparison-table">
+
+                    <thead>
+                        <tr>
+                            <th>Destination</th>
+                            <th>Estimated Price (USD)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="comparison-results">
+
+                        <tr>
+                            <td>🇺🇸 United States</td>
+                            <td>$3,000</td>
+                        </tr>
+
+                        <tr>
+                            <td>🇪🇬 Egypt</td>
+                            <td>$900</td>
+                        </tr>
+
+                        <tr>
+                            <td>🇹🇷 Turkey</td>
+                            <td>$1,200</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="price-disclaimer">
+                These figures are illustrative examples for this
+                educational prototype, not verified quotations.
+                Actual prices depend on the provider, procedure,
+                patient needs, and additional services.
+            </p>
+
+        </section>
+
+        <!-- Healthcare Providers -->
+        <section class="providers section-padding" id="providers">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE YOUR OPTIONS</span>
+
+                <h2>Featured Healthcare Providers</h2>
+
+                <p>
+                    Explore sample provider profiles from our
+                    international destinations.
+                </p>
+            </div>
+
+            <div class="provider-grid">
+
+                <article class="provider-card">
+                    <div class="provider-icon">🏥</div>
+
+                    <div class="provider-info">
+                        <span class="provider-country">🇺🇸 USA</span>
+
+                        <h3>Sample Medical Center</h3>
+
+                        <p>United States</p>
+
+                        <p>
+                            Example provider profile for comparing
+                            local healthcare options.
+                        </p>
+
+                        <a href="#consultation">Request Information →</a>
+                    </div>
+                </article>
+
+                <article class="provider-card">
+                    <div class="provider-icon">🏥</div>
+
+                    <div class="provider-info">
+                        <span class="provider-country">🇪🇬 Egypt</span>
+
+                        <h3>Sample Healthcare Clinic</h3>
+
+                        <p>Cairo, Egypt</p>
+
+                        <p>
+                            Example provider profile for exploring
+                            international healthcare options.
+                        </p>
+
+                        <a href="#consultation">Request Information →</a>
+                    </div>
+                </article>
+
+                <article class="provider-card">
+                    <div class="provider-icon">🏥</div>
+
+                    <div class="provider-info">
+                        <span class="provider-country">🇹🇷 Turkey</span>
+
+                        <h3>Sample International Hospital</h3>
+
+                        <p>Istanbul, Turkey</p>
+
+                        <p>
+                            Example provider profile for exploring
+                            medical travel possibilities.
+                        </p>
+
+                        <a href="#consultation">Request Information →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="price-disclaimer">
+                Provider names and profiles shown here are fictional
+                examples and do not represent verified medical facilities.
+            </p>
+
+        </section>
+
+        <!-- Countries -->
+        <section class="countries section-padding" id="countries">
+
+            <div class="section-heading">
+                <span class="eyebrow">INTERNATIONAL DESTINATIONS</span>
+
+                <h2>Explore Healthcare Destinations</h2>
+
+                <p>
+                    Compare healthcare options across different countries.
+                </p>
+            </div>
+
+            <div class="country-grid">
+
+                <article class="country-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1503634192480-e1a0d5b6e4b5?w=700"
+                        alt="United States city skyline">
+
+                    <div class="country-info">
+                        <h3>🇺🇸 United States</h3>
+
+                        <p>
+                            Explore local healthcare options and
+                            use them as a price comparison reference.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="country-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1539768942893-daf53e448371?w=700"
+                        alt="Egyptian pyramids">
+
+                    <div class="country-info">
+                        <h3>🇪🇬 Egypt</h3>
+
+                        <p>
+                            Discover healthcare providers and
+                            estimated treatment prices in Egypt.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="country-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=700"
+                        alt="Istanbul Turkey city skyline">
+
+                    <div class="country-info">
+                        <h3>🇹🇷 Turkey</h3>
+
+                        <p>
+                            Explore healthcare services and
+                            medical travel opportunities in Turkey.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works section-padding" id="how-it-works">
+
+            <div class="section-heading">
+                <span class="eyebrow">SIMPLE AND CONVENIENT</span>
+
+                <h2>How TripCare Works</h2>
+            </div>
+
+            <div class="steps-grid">
+
+                <article class="step">
+                    <span>01</span>
+                    <h3>Choose a Treatment</h3>
+                    <p>
+                        Explore the medical services you are
+                        interested in.
+                    </p>
+                </article>
+
+                <article class="step">
+                    <span>02</span>
+                    <h3>Compare Prices</h3>
+                    <p>
+                        Review estimated treatment costs across
+                        different countries.
+                    </p>
+                </article>
+
+                <article class="step">
+                    <span>03</span>
+                    <h3>Find a Provider</h3>
+                    <p>
+                        Explore healthcare providers and request
+                        information.
+                    </p>
+                </article>
+
+                <article class="step">
+                    <span>04</span>
+                    <h3>Plan Your Journey</h3>
+                    <p>
+                        Explore travel and accommodation
+                        estimates for your trip.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Consultation Request -->
+        <section class="consultation section-padding" id="consultation">
+
+            <div class="section-heading">
+                <span class="eyebrow">LET'S GET STARTED</span>
+
+                <h2>Request a Consultation</h2>
+
+                <p>
+                    Submit a general information request.
+                    Do not include medical records or sensitive health details.
+                </p>
+            </div>
+
+            <form id="consultation-form" class="consultation-form">
+
+                <div class="form-group">
+                    <label for="patient-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="patient-name"
+                        name="name"
+                        placeholder="Enter your name"
+                        minlength="2"
+                        maxlength="80"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="patient-email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="patient-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        maxlength="120"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="requested-treatment">Treatment of Interest</label>
+
+                    <select
+                        id="requested-treatment"
+                        name="treatment"
+                        required>
+
+                        <option value="">Choose a treatment</option>
+                        <option value="Dental Care">Dental Care</option>
+                        <option value="Hair Transplant">Hair Transplant</option>
+                        <option value="Eye Care">Eye Care</option>
+                        <option value="Other Procedures">Other Procedures</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferred-country">Preferred Destination</label>
+
+                    <select
+                        id="preferred-country"
+                        name="country"
+                        required>
+
+                        <option value="">Choose a destination</option>
+                        <option value="United States">United States</option>
+                        <option value="Egypt">Egypt</option>
+                        <option value="Turkey">Turkey</option>
+                        <option value="Not Sure">Not Sure Yet</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="patient-message">Additional Questions (Optional)</label>
+
+                    <textarea
+                        id="patient-message"
+                        name="message"
+                        rows="5"
+                        maxlength="1000"
+                        placeholder="Enter general questions only. Do not include medical information."></textarea>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Submit Request
+                </button>
+
+                <p id="form-message" class="form-message" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section-padding" id="contact">
+
+            <h2>Start Exploring Your Options</h2>
+
+            <p>
+                Discover international healthcare possibilities
+                with TripCare.
+            </p>
+
+            <a href="#consultation" class="primary-button">
+                Get in Touch
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <a href="index.html" class="logo">✚ TripCare</a>
+
+        <p>Healthcare Without Borders.</p>
+
+        <p class="disclaimer">
+            TripCare is an educational prototype. Prices and provider
+            information are illustrative and are not medical advice
+            or verified healthcare quotations.
+        </p>
+
+        <p>© 2026 TripCare. All rights reserved.</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

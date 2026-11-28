@@ -58,8 +58,9 @@ async function startServer() {
 
         console.log("Connected to MongoDB successfully!");
 
-        app.listen(PORT, () => {
-            console.log(`TripCare server running at http://localhost:${PORT}`);
+        // Listen on the network interface required by Render
+        app.listen(PORT, "0.0.0.0", () => {
+            console.log(`TripCare server running on port ${PORT}`);
         });
 
     } catch (error) {

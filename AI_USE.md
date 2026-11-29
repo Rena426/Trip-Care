@@ -1,4 +1,3 @@
-
 # AI Use Disclosure – TripCare
 
 Artificial intelligence tools were used as development assistance during the creation of TripCare.
@@ -10,12 +9,14 @@ Artificial intelligence tools were used as development assistance during the cre
 - Helping develop the Node.js and Express server.
 - Assisting with MongoDB and Mongoose integration.
 - Reviewing API routes and server-side validation.
-
+- Troubleshooting errors and reviewing security configurations.
+- Assisting with project documentation.
 
 ## Developer Responsibilities
-I created and organized the project code using Visual Studio Code. I developed the website and its features while using AI assistance to review my code, identify potential errors, explain problems, and help me correct them.
 
-I was responsible for making the development decisions, applying the suggested corrections, and understanding how the application works. I will also test the application and verify its functionality before submission.
+I created and organized the project code using Visual Studio Code. I developed the website and its features while using AI assistance to review code, identify potential errors, explain problems, and help correct them.
+
+I was responsible for making development decisions, applying suggested corrections, and understanding how the application works. I tested the application's functionality, including consultation form validation, successful submissions, and administrator operations.
 
 ## Tools Used
 
@@ -24,3 +25,4 @@ I was responsible for making the development decisions, applying the suggested c
 - Node.js
 - MongoDB Atlas
 - GitHub
+- Render

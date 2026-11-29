@@ -1,60 +1,31 @@
-
 # TripCare – OWASP Top 10 Security Risks
 
 ## Introduction
 
-Security is important for TripCare because the application accepts user information and stores consultation requests. The following risks describe potential security problems and the steps used to reduce them.
+Security is important for TripCare because the application accepts user information and stores consultation requests. This document identifies three OWASP Top 10 security risks that are relevant to TripCare and explains the protections implemented to reduce them.
 
 ### 1. Broken Access Control
-Unauthorized users could attempt to view or change private consultation requests.
 
-**Protection:** Administrator authentication protects the API routes used to view, update, and delete consultation records.
+Unauthorized users could attempt to view, update, or delete private consultation requests.
 
-### 2. Cryptographic Failures
-Sensitive information could be exposed if database credentials are shared or transmitted insecurely.
+**Protection:** Administrator authentication using Express Basic Auth protects the API routes used to retrieve, update, and delete consultation records. Administrator credentials are stored in environment variables rather than hardcoded in the application.
 
-**Protection:** Database credentials are stored in environment variables and excluded from GitHub using `.gitignore`. HTTPS will be used when the application is deployed.
+### 2. Security Misconfiguration
+
+Incorrect server settings or exposed credentials could create security weaknesses.
+
+**Protection:** TripCare uses Helmet to add security-related HTTP headers, CORS to restrict permitted frontend origins, and Express Rate Limit to limit repeated requests. Database and administrator credentials are stored in environment variables, and `.env` is excluded from GitHub using `.gitignore`. The deployed website uses HTTPS through Render.
 
 ### 3. Injection
-Malicious input could be submitted through forms or API requests.
 
-**Protection:** Server-side validation checks submitted information, and Mongoose handles database queries.
+Malicious or unexpected input could be submitted through the consultation form or API requests.
 
-### 4. Insecure Design
-An application may expose unnecessary information or collect more data than it needs.
-
-**Protection:** TripCare collects only general contact and consultation request information. Users are instructed not to submit medical records or sensitive health details.
-
-### 5. Security Misconfiguration
-Incorrect server settings could expose application information.
-
-**Protection:** Helmet is used to add security-related HTTP headers. Environment variables are used for configuration.
-
-### 6. Vulnerable and Outdated Components
-Outdated software packages may contain known security vulnerabilities.
-
-**Protection:** Project dependencies are installed through npm and should be reviewed and updated regularly.
-
-### 7. Identification and Authentication Failures
-Weak administrator credentials or missing authentication could allow unauthorized access.
-
-**Protection:** Administrator credentials are stored in environment variables, and protected API routes require authentication.
-
-### 8. Software and Data Integrity Failures
-Unauthorized or unexpected changes to application data could affect its reliability.
-
-**Protection:** Server-side validation and controlled API operations help prevent invalid updates to consultation records.
-
-### 9. Security Logging and Monitoring Failures
-Without useful error information, problems may be difficult to identify.
-
-**Protection:** The server logs errors from database and API operations to help with troubleshooting.
-
-### 10. Server-Side Request Forgery (SSRF)
-An application could be tricked into making requests to unauthorized internal or external resources.
-
-**Protection:** TripCare does not currently accept user-provided URLs or make server-side requests based on submitted URLs.
+**Protection:** TripCare uses server-side validation to check submitted information, including input types, email formats, field lengths, treatment selections, and destination selections. Mongoose is used for database operations to help prevent unsafe database queries.
 
 ## Conclusion
 
-TripCare uses several basic security practices, including administrator authentication, input validation, environment variables, security headers, and rate limiting. These protections reduce common risks, but the application still requires testing and security review before real-world use.
+TripCare implements several security practices to reduce these risks, including administrator authentication, server-side validation, environment variables, security headers, and rate limiting. An npm security audit was also completed and reported zero known vulnerabilities. These protections improve the application's security, but they do not guarantee that every vulnerability has been eliminated. Further security testing and regular maintenance are recommended before using the application in a real healthcare environment.
+
+## Reference
+
+OWASP Foundation. (2025). *OWASP Top 10:2025*. https://owasp.org/Top10/
